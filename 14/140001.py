@@ -54,10 +54,13 @@ print(cnt)'''
     if numm.count('0') == 60:
         print(y)'''
 
-ans = []
+'''ans = []
 for x in range(1,2030):
     numm = p(2**2025 + 2**2024 - 2**2021 - x, 4)
     ans.append([numm.count('0'), x])
-print(max(ans))
+print(max(ans))'''
+
+print(bin(2027))
+print(int('1111110101111', 2))
 
 
