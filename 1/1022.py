@@ -8,11 +8,11 @@ for i in permutations('АБВГДЕЖ'):
     if all(str(i.index(x)+1) in matrix[i.index(y)] for x,y in graph):
         print(*i)'''
 
-graph = 'CH HA AD DF BF CB HE BE AE GD GF'.split()
-matrix = '567 38 248 367 168 145 14 235'.split()
+graph = 'AB BH HF FD DC CE EA GC GE GF AH'.split()
+matrix = '567 348 278 27 168 15 134 235'.split()
 
 for i in permutations('ABCDEFGH'):
     if all(str(i.index(x)+1) in matrix[i.index(y)] for x,y in graph):
         print(*i)
 
-#5+8
+#15+11
